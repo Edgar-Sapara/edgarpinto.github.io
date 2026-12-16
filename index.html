@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edgar Cabamba Pinto | Engenharia da Computação, IoT e Automação</title>
+  <meta name="description" content="Portfólio de Edgar Cabamba Pinto, engenheiro da computação com foco em IoT industrial, automação e sistemas embarcados.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ===== CABEÇALHO ===== -->
+  <header class="header" id="topo">
+    <nav class="nav container" aria-label="Navegação principal">
+      <a href="#inicio" class="logo">
+        <span class="logo__dot" aria-hidden="true"></span>edgar.pinto
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#sobre" class="nav__link">Sobre</a></li>
+        <li><a href="#projetos" class="nav__link">Projetos</a></li>
+        <li><a href="#experiencia" class="nav__link">Experiência</a></li>
+        <li><a href="#formacao" class="nav__link">Formação</a></li>
+        <li><a href="#habilidades" class="nav__link">Habilidades</a></li>
+        <li><a href="#contato" class="btn btn--primary btn--sm">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero grid-bg" id="inicio">
+      <div class="container hero__inner">
+        <div class="hero__text reveal">
+          <p class="eyebrow">// ENGENHARIA DA COMPUTAÇÃO · IIoT · AUTOMAÇÃO</p>
+          <h1 class="hero__title">Edgar Cabamba Pinto</h1>
+          <p class="hero__lead">Desenvolvo soluções que conectam sensores, máquinas e dados, de protótipos com ESP32 a sistemas supervisórios para a indústria.</p>
+          <p class="hero__sub">Engenheiro da Computação pela Estácio, pós-graduando em Automação Industrial e Robótica no IFRJ e auxiliar técnico na Nextcon IoT.</p>
+
+          <div class="hero__actions">
+            <a href="#projetos" class="btn btn--primary">Ver projetos</a>
+            <a href="#contato" class="btn btn--ghost">Entrar em contato</a>
+          </div>
+
+          <ul class="social">
+            <li><a href="#" data-placeholder="SEU LINKEDIN">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v6M8 7.5v.01M12 17v-6M12 13.5c0-1.5 1-2.5 2.5-2.5S17 12 17 13.5V17"/></svg>LinkedIn</a></li>
+            <li><a href="#" data-placeholder="SEU GITHUB">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 19c-4 1.5-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub</a></li>
+            <li><a href="https://lattes.cnpq.br/3358348772920030" target="_blank" rel="noopener">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 19.5V5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2"/><path d="M8 7h6"/></svg>Currículo Lattes</a></li>
+          </ul>
+        </div>
+
+        <!-- Cartão estilo "telemetria" -->
+        <aside class="device reveal" aria-label="Resumo do perfil">
+          <div class="device__head">
+            <span>device://edgar-pinto</span>
+            <span class="status"><span class="status__dot" aria-hidden="true"></span>online</span>
+          </div>
+          <dl class="device__body">
+            <div><dt>local</dt><dd>Rio de Janeiro, BR</dd></div>
+            <div><dt>cargo</dt><dd>Auxiliar técnico · Nextcon IoT</dd></div>
+            <div><dt>estudando</dt><dd>Pós · Automação e Robótica</dd></div>
+            <div><dt>stack</dt><dd>ESP32 · Python · Node-RED</dd></div>
+            <div><dt>equipe</dt><dd>Strong-E · Beetleweight</dd></div>
+          </dl>
+          <p class="device__prompt">&gt; <span id="typed" data-text="aberto a projetos e oportunidades"></span><span class="cursor" aria-hidden="true">_</span></p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===== SOBRE ===== -->
+    <section class="section" id="sobre">
+      <div class="container split">
+        <div class="split__head reveal">
+          <p class="section__num">01 / SOBRE</p>
+          <h2 class="section__title">Do sensor ao dado que vira decisão.</h2>
+        </div>
+        <div class="split__body prose reveal">
+          <p>Nasci em Luanda, Angola, e construí minha carreira técnica no Rio de Janeiro. Sou formado em Engenharia da Computação pela Universidade Estácio de Sá e hoje faço especialização em Automação Industrial e Robótica no IFRJ.</p>
+          <p>Na Nextcon IoT, trabalho com análise de dados de sensores, monitoramento de dispositivos em campo e relatórios técnicos automatizados. Fora do trabalho, lidero a criação de robôs de combate na equipe Strong-E e desenvolvo protótipos com ESP32 e ESP8266.</p>
+          <p>Meu foco é a Indústria 4.0: Internet das Coisas, sistemas supervisórios, robótica e inteligência artificial aplicada a processos reais.</p>
+          <ul class="pills">
+            <li>Internet das Coisas</li>
+            <li>Indústria 4.0</li>
+            <li>Automação industrial</li>
+            <li>Robótica</li>
+            <li>Sistemas embarcados</li>
+            <li>IA aplicada</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJETOS ===== -->
+    <section class="section section--alt" id="projetos">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__num">02 / PROJETOS</p>
+          <h2 class="section__title">Projetos em destaque</h2>
+          <p class="section__desc">Do protótipo na bancada ao supervisório: projetos acadêmicos, de pesquisa e de equipe.</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filtrar projetos">
+          <button class="filter is-active" data-filter="todos" aria-pressed="true">Todos</button>
+          <button class="filter" data-filter="iot" aria-pressed="false">IoT</button>
+          <button class="filter" data-filter="automacao" aria-pressed="false">Automação</button>
+          <button class="filter" data-filter="robotica" aria-pressed="false">Robótica</button>
+        </div>
+
+        <div class="projects" id="projectGrid">
+
+          <article class="card reveal" data-category="iot">
+            <div class="card__media grid-bg">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 14h16l-2 6H6z"/><path d="M12 3v8M9 8l3 3 3-3"/></svg>
+              <span>[FOTO DO PROJETO]</span>
+            </div>
+            <div class="card__body">
+              <p class="card__meta">TCC · 2025</p>
+              <h3 class="card__title">Alimentador e Bebedouro Inteligente para Pets</h3>
+              <p class="card__text">Alimentação e hidratação automáticas acionadas por sensores, com alertas por aplicativo e interface de monitoramento remoto para tutores com rotina corrida.</p>
+              <ul class="tags"><li>IoT</li><li>Python</li><li>Sensores</li><li>App</li></ul>
+            </div>
+          </article>
+
+          <article class="card reveal" data-category="iot">
+            <div class="card__media grid-bg">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9 15a3 3 0 0 0 3 3"/></svg>
+              <span>[FOTO DO PROJETO]</span>
+            </div>
+            <div class="card__body">
+              <p class="card__meta">PESQUISA · 2025 · RESPONSÁVEL</p>
+              <h3 class="card__title">Irrigação Automatizada e Inteligente com IoT</h3>
+              <p class="card__text">Sensores de umidade do solo e relé com bomba d'água controlados por NodeMCU, com dados em tempo real no ThingSpeak e monitoramento web. Liderei uma equipe de quatro alunos.</p>
+              <ul class="tags"><li>ESP8266</li><li>ThingSpeak</li><li>Sensores</li><li>Web</li></ul>
+            </div>
+          </article>
+
+          <article class="card reveal" data-category="automacao">
+            <div class="card__media grid-bg">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M7 13l3-3 2 2 4-4"/><path d="M9 21h6M12 17v4"/></svg>
+              <span>[PRINT DA TELA]</span>
+            </div>
+            <div class="card__body">
+              <p class="card__meta">PÓS IFRJ · 2026</p>
+              <h3 class="card__title">Sistema Supervisório: Câmara Fria e Célula Robótica</h3>
+              <p class="card__text">Telas de supervisão em Node-RED com alarmes, modos AUTO/MANUAL e intertravamentos, seguindo as boas práticas das normas ISA-101 e ISA-18.2.</p>
+              <ul class="tags"><li>Node-RED</li><li>SCADA</li><li>ISA-101</li><li>ISA-18.2</li></ul>
+            </div>
+          </article>
+
+          <article class="card reveal" data-category="automacao iot">
+            <div class="card__media grid-bg">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M6 13h12"/><path d="M10 9h4"/><path d="M2 7h4M18 17h4"/></svg>
+              <span>[PRINT DA TELA]</span>
+            </div>
+            <div class="card__body">
+              <p class="card__meta">PÓS IFRJ · 2026</p>
+              <h3 class="card__title">Tanque Industrial Inteligente com IoT</h3>
+              <p class="card__text">Controle de enchimento, aquecimento a 80 °C e esvaziamento em ciclos, com malha PID, temporização e intertravamentos no CENTUM VP (System View) e supervisão IoT.</p>
+              <ul class="tags"><li>CENTUM VP</li><li>PID</li><li>DCS</li><li>IoT</li></ul>
+            </div>
+          </article>
+
+          <article class="card reveal" data-category="iot">
+            <div class="card__media grid-bg">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></svg>
+              <span>[IMAGEM DO DASHBOARD]</span>
+            </div>
+            <div class="card__body">
+              <p class="card__meta">ARTIGO · 2026</p>
+              <h3 class="card__title">Controle Inteligente de Estoque com RFID e IoT</h3>
+              <p class="card__text">Leitores RFID com ESP32 publicando via MQTT, banco PostgreSQL, módulos de IA em Python e um dashboard de supervisão para Logística 4.0.</p>
+              <ul class="tags"><li>ESP32</li><li>RFID</li><li>MQTT</li><li>PostgreSQL</li></ul>
+            </div>
+          </article>
+
+          <article class="card reveal" data-category="robotica">
+            <div class="card__media grid-bg">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="9" rx="2"/><circle cx="7" cy="19" r="2"/><circle cx="17" cy="19" r="2"/><path d="M8 8V5h8v3M20 11l2-2"/></svg>
+              <span>[FOTO DO ROBÔ]</span>
+            </div>
+            <div class="card__body">
+              <p class="card__meta">EQUIPE STRONG-E · LÍDER</p>
+              <h3 class="card__title">Robôs de Combate Beetleweight</h3>
+              <p class="card__text">Lidero o time de criação de robôs de combate da equipe de robótica Strong-E (Estácio, campus Maracanã), do projeto mecânico à eletrônica embarcada.</p>
+              <ul class="tags"><li>Robótica</li><li>Liderança</li><li>Competição</li></ul>
+            </div>
+          </article>
+
+        </div>
+        <p class="empty" id="emptyMsg" hidden>Nenhum projeto nesta categoria.</p>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIÊNCIA ===== -->
+    <section class="section" id="experiencia">
+      <div class="container split">
+        <div class="split__head reveal">
+          <p class="section__num">03 / EXPERIÊNCIA</p>
+          <h2 class="section__title">Trajetória profissional</h2>
+        </div>
+        <div class="split__body timeline">
+
+          <article class="job reveal">
+            <header class="job__head">
+              <h3>Auxiliar Técnico · Nextcon IoT</h3>
+              <span class="job__date">2024 — atual</span>
+            </header>
+            <ul class="job__list">
+              <li>Análise de dados de sensores IoT de temperatura e umidade transmitidos ao ThingSpeak.</li>
+              <li>Monitoramento da frota de dispositivos: disponibilidade, reinicializações, falhas de sondas e estabilidade.</li>
+              <li>Relatórios técnicos e gerenciais automatizados em Python, com gráficos e indicadores.</li>
+              <li>Testes de qualificação (burn-in) de lotes de sensores antes da entrega.</li>
+            </ul>
+          </article>
+
+          <article class="job reveal">
+            <header class="job__head">
+              <h3>Líder de Robôs de Combate · Equipe Strong-E</h3>
+              <span class="job__date">Universidade Estácio de Sá</span>
+            </header>
+            <p>Coordeno o time que projeta e constrói robôs da categoria Beetleweight e a criação de novos projetos da equipe.</p>
+          </article>
+
+          <article class="job reveal">
+            <header class="job__head">
+              <h3>Cartazista · 4P Marketing</h3>
+              <span class="job__date">2018 — 2022</span>
+            </header>
+            <p>Criação de material visual para pontos de venda. Uma base em comunicação visual que hoje aplico em interfaces e telas de supervisão.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FORMAÇÃO ===== -->
+    <section class="section section--alt" id="formacao">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__num">04 / FORMAÇÃO</p>
+          <h2 class="section__title">Formação acadêmica e certificações</h2>
+        </div>
+
+        <div class="degrees">
+          <article class="degree reveal">
+            <div class="degree__top">
+              <span class="degree__date">2026 — em andamento</span>
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M22 9L12 4 2 9l10 5 10-5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/></svg>
+            </div>
+            <h3>Especialização em Automação Industrial e Robótica</h3>
+            <p>Instituto Federal do Rio de Janeiro (IFRJ) · Campus Volta Redonda</p>
+          </article>
+          <article class="degree reveal">
+            <div class="degree__top">
+              <span class="degree__date">2018 — 2025</span>
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M22 9L12 4 2 9l10 5 10-5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/></svg>
+            </div>
+            <h3>Graduação em Engenharia da Computação</h3>
+            <p>Universidade Estácio de Sá (UNESA) · TCC: Alimentador e Bebedouro Inteligente para Pets utilizando IoT</p>
+          </article>
+        </div>
+
+        <h3 class="subhead">Cursos e certificações</h3>
+        <div class="certs">
+          <div class="cert reveal"><span>2026 · PUCRS · 10h</span><p>Internet das Coisas, IA e a Revolução Conectada</p></div>
+          <div class="cert reveal"><span>2025 · ABED · 80h</span><p>Internet das Coisas (IoT)</p></div>
+          <div class="cert reveal"><span>2025 · PUCRS · 10h</span><p>Transformando-se para a era da Internet das Coisas</p></div>
+          <div class="cert reveal"><span>2024 · PUCRS · 10h</span><p>Indústria 4.0</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== HABILIDADES ===== -->
+    <section class="section" id="habilidades">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__num">05 / HABILIDADES</p>
+          <h2 class="section__title">Ferramentas e tecnologias</h2>
+        </div>
+        <div class="skills">
+          <div class="skill reveal">
+            <h3>Hardware e embarcados</h3>
+            <p>ESP32 · ESP8266 · Arduino · NodeMCU · DS18B20 · AHT20 · BMP280 · RFID RC522 · relés e atuadores</p>
+          </div>
+          <div class="skill reveal">
+            <h3>Programação</h3>
+            <p>Python · C/C++ (Arduino) · Flask · Tkinter · HTML/CSS/JS · PostgreSQL</p>
+          </div>
+          <div class="skill reveal">
+            <h3>IoT e dados</h3>
+            <p>ThingSpeak · MQTT · análise estatística · dashboards · relatórios automatizados</p>
+          </div>
+          <div class="skill reveal">
+            <h3>Automação e controle</h3>
+            <p>Node-RED · CENTUM VP (System View) · controle PID · ISA-101 · ISA-18.2 · ISA S5.1 · MATLAB/Simulink</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== IMPACTO SOCIAL ===== -->
+    <section class="section section--alt">
+      <div class="container social-impact">
+        <div class="social-impact__text reveal">
+          <p class="section__num">06 / ALÉM DO TRABALHO</p>
+          <h2 class="section__title">Robótica educacional para crianças</h2>
+          <p>Estou desenvolvendo um projeto de robótica com Arduino e ESP32 para uma ONG, voltado a crianças de 8 a 14 anos. O objetivo é simples: fazer elas se apaixonarem por tecnologia construindo com as próprias mãos.</p>
+        </div>
+        <svg class="social-impact__art" aria-hidden="true" viewBox="0 0 24 24"><rect x="5" y="7" width="14" height="11" rx="3"/><circle cx="9.5" cy="12" r="1.3"/><circle cx="14.5" cy="12" r="1.3"/><path d="M10 15.5h4M12 7V4M3 11v3M21 11v3M8 18v2M16 18v2"/></svg>
+      </div>
+    </section>
+
+    <!-- ===== CONTATO ===== -->
+    <section class="section contact grid-bg" id="contato">
+      <div class="container contact__inner reveal">
+        <p class="section__num">07 / CONTATO</p>
+        <h2 class="contact__title">Vamos conectar o seu próximo projeto?</h2>
+        <p class="section__desc">Aberto a oportunidades em IoT, automação industrial e sistemas embarcados, e a parcerias em projetos de pesquisa.</p>
+
+        <div class="email-box">
+          <span id="emailText">[SEU E-MAIL PROFISSIONAL]</span>
+          <button class="btn btn--primary btn--sm" id="copyEmail" type="button">Copiar e-mail</button>
+        </div>
+        <p class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></p>
+
+        <div class="contact__links">
+          <a href="#" class="btn btn--ghost" data-placeholder="SEU LINKEDIN">LinkedIn</a>
+          <a href="#" class="btn btn--ghost" data-placeholder="SEU GITHUB">GitHub</a>
+          <a href="https://lattes.cnpq.br/3358348772920030" class="btn btn--ghost" target="_blank" rel="noopener">Lattes</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© <span id="year">2026</span> Edgar Cabamba Pinto</span>
+      <span>Rio de Janeiro · Brasil</span>
+    </div>
+  </footer>
+
+  <a href="#topo" class="to-top" id="toTop" aria-label="Voltar ao topo">
+    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
